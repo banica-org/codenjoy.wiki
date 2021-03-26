@@ -1,8 +1,6 @@
 Currently to run Codenjoy project you need to follow these steps:
 #### 1. Download and configure [PostgreSQL](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
-
-
-     * You can find installation video [here](https://www.youtube.com/watch?v=RAFZleZYxsc)
+You can find installation video [here](https://www.youtube.com/watch?v=RAFZleZYxsc)
 
 #### 2. Create database and configure the connection through _application-postgres.yml_ file in CodingDojo\server\src\main\resources\
 
