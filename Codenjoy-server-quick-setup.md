@@ -13,13 +13,19 @@ Currently to run Codenjoy project you need to follow these steps:
    *    user: 'username'
    *    password: 'password' 
 
-#### 3. Run with these maven configuration parameters to build a game (I'm using kata cause is the closest to our idea):
+#### 3. Run with these maven configuration parameters to build the game engine:
+
+Working directory: C:/*your_directory_path*/codenjoy/CodingDojo/games/engine
+
+with maven command: clean install -DskipTests=true -f pom.xml
+
+#### 4. Run with these maven configuration parameters to build a game (I'm using kata cause is the closest to our idea):
 
 Working directory: C:/*your_directory_path*/codenjoy/CodingDojo/games/kata
 
 with maven command: clean install -DskipTests=true -f pom.xml
 
-#### 4. Build the project with these maven configuration parameters:
+#### 5. Build the project with these maven configuration parameters:
 
 Working directory: C:/*your_directory_path*/codenjoy/CodingDojo/server
 
